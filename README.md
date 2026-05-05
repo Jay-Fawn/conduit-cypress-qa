@@ -52,6 +52,12 @@ This project demonstrates:
 2. Install dependencies with `npm install`
 3. Run Cypress with `npx cypress open`
 
+## Test Documentation
+
+Supporting QA documentation for this project is available here:
+
+- [Conduit Test Documentation](https://docs.google.com/spreadsheets/d/1lla2k0WG8QepQr113P1INMW3AHQSmMpn4jomHfalUWE/edit?usp=sharing)
+
 ## Author
 
 Jonathan Aguilar
